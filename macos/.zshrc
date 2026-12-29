@@ -2,6 +2,10 @@
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
+# Zsh Completion System
+autoload -Uz compinit
+compinit
+
 export HOMEBREW_NO_ENV_HINTS=1
 export PATH="/opt/homebrew/opt/rustup/bin:$PATH"
 
@@ -57,6 +61,7 @@ alias dc="zed ~/.config/doom"
 
 #Rands
 alias n="yazi"
+alias y="yazi"
 alias adbc="adb connect"
 
 #Opencode
@@ -79,7 +84,6 @@ alias vlc_mp3='duti -s org.videolan.vlc public.mp3 all'
 command -v zoxide >/dev/null && eval "$(zoxide init zsh)"
 command -v starship >/dev/null && eval "$(starship init zsh)"
 command -v fzf >/dev/null && eval "$(fzf --zsh)"
-
 
 # Cloudflare CLI
 if [ -f '/Users/giorgos/Library/Preferences/cloudflare/completions/cf.zsh' ]; then source '/Users/giorgos/Library/Preferences/cloudflare/completions/cf.zsh'; fi
