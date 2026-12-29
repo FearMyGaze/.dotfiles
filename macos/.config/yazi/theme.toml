@@ -1,0 +1,167 @@
+#:schema https://yazi-rs.github.io/schemas/theme.json
+# Gruvbox Light theme for Yazi (palette from morhetz/gruvbox)
+
+[flavor]
+dark  = ""
+light = ""
+
+[app]
+overall = { fg = "#3c3836", bg = "#fbf1c7" }
+
+[mgr]
+cwd = { fg = "#076678", bold = true }
+
+# Find
+find_keyword  = { fg = "#b57614", bold = true, italic = true, underline = true }
+find_position = { fg = "#8f3f71", bg = "#ebdbb2", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "#427b58", italic = true }
+
+# Marker
+marker_copied   = { fg = "#98971a", bg = "#98971a" }
+marker_cut      = { fg = "#cc241d", bg = "#cc241d" }
+marker_marked   = { fg = "#689d6a", bg = "#689d6a" }
+marker_selected = { fg = "#d79921", bg = "#d79921" }
+marker_symbol   = "│"
+
+# Count
+count_copied   = { fg = "#fbf1c7", bg = "#79740e" }
+count_cut      = { fg = "#fbf1c7", bg = "#9d0006" }
+count_selected = { fg = "#282828", bg = "#d79921" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#a89984" }
+
+# Highlighting
+syntect_theme = ""
+
+[tabs]
+active   = { fg = "#fbf1c7", bg = "#076678", bold = true }
+inactive = { fg = "#076678", bg = "#ebdbb2" }
+
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#fbf1c7", bg = "#076678", bold = true }
+normal_alt  = { fg = "#076678", bg = "#ebdbb2" }
+
+select_main = { fg = "#fbf1c7", bg = "#9d0006", bold = true }
+select_alt  = { fg = "#9d0006", bg = "#ebdbb2" }
+
+unset_main = { fg = "#fbf1c7", bg = "#d65d0e", bold = true }
+unset_alt  = { fg = "#d65d0e", bg = "#ebdbb2" }
+
+[indicator]
+parent  = { reversed = true }
+current = { reversed = true }
+preview = { underline = true }
+padding = { open = "", close = "" }
+
+[status]
+overall   = {}
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+# Permissions
+perm_sep   = { fg = "#a89984" }
+perm_type  = { fg = "#79740e" }
+perm_read  = { fg = "#b57614" }
+perm_write = { fg = "#9d0006" }
+perm_exec  = { fg = "#427b58" }
+
+# Progress
+progress_label  = { bold = true }
+progress_normal = { fg = "#79740e", bg = "#d5c4a1" }
+progress_error  = { fg = "#fbf1c7", bg = "#9d0006" }
+
+[which]
+border          = { fg = "#076678" }
+cols            = 3
+mask            = {}
+cand            = { fg = "#427b58" }
+rest            = { fg = "#a89984" }
+desc            = { fg = "#8f3f71" }
+separator       = "  "
+separator_style = { fg = "#a89984" }
+
+[confirm]
+border     = { fg = "#076678" }
+title      = { fg = "#076678", bold = true }
+body       = {}
+list       = {}
+btn_yes    = { fg = "#fbf1c7", bg = "#79740e", bold = true }
+btn_no     = { fg = "#3c3836", bg = "#ebdbb2" }
+btn_labels = [ "  [Y]es  ", "  (N)o  " ]
+
+[spot]
+border = { fg = "#076678" }
+title  = { fg = "#076678", bold = true }
+
+# Table
+tbl_col  = { fg = "#076678" }
+tbl_cell = { fg = "#fbf1c7", bg = "#b57614" }
+
+[notify]
+title_info  = { fg = "#79740e" }
+title_warn  = { fg = "#b57614" }
+title_error = { fg = "#9d0006" }
+
+icon_info  = ""
+icon_warn  = ""
+icon_error = ""
+
+[pick]
+border   = { fg = "#076678" }
+active   = { fg = "#8f3f71", bold = true }
+inactive = {}
+
+[input]
+border   = { fg = "#076678" }
+title    = {}
+value    = {}
+selected = { reversed = true }
+
+[cmp]
+border   = { fg = "#076678" }
+active   = { reversed = true }
+inactive = {}
+
+icon_file    = ""
+icon_folder  = ""
+icon_command = ""
+
+[tasks]
+border  = { fg = "#076678" }
+title   = {}
+hovered = { fg = "#8f3f71", bold = true }
+
+[help]
+border  = { fg = "#076678" }
+chord   = { fg = "#427b58" }
+action  = {}
+hovered = { reversed = true, bold = true }
+
+[filetype]
+rules = [
+	# Image
+	{ mime = "**/image/*", fg = "#b57614" },
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#8f3f71" },
+	# Archive
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#9d0006" },
+	# Document
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#427b58" },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#7c6f64" },
+	# Special file
+	{ url = "*", is = "orphan", fg = "#fbf1c7", bg = "#9d0006" },
+	{ url = "*", is = "exec"  , fg = "#79740e" },
+	# Dummy file
+	{ url = "*", is = "dummy", fg = "#fbf1c7", bg = "#9d0006" },
+	{ url = "*/", is = "dummy", fg = "#fbf1c7", bg = "#9d0006" },
+	# Fallback
+	{ url = "*/", fg = "#076678" }
+]

@@ -44,8 +44,8 @@
     "buffer_font_size": 11,
     "buffer_font_family": "Maple Mono NF",
     "theme": {
-        "mode": "dark",
-        "light": "Gruvbox Light",
+        "mode": "light",
+        "light": "Grove Light Soft",
         "dark": "Gruvbox Dark",
     },
     "show_wrap_guides": true,

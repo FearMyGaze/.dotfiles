@@ -1,0 +1,11 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "instructions": ["~/.config/opencode/AGENTS.md"],
+    "compaction": {
+        "auto": true,
+        "keep": {
+            "tokens": 12000
+        },
+        "buffer": "15%"
+    }
+}
