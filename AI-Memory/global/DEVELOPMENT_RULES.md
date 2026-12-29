@@ -28,4 +28,3 @@
 - Keep project documentation up to date.
 - Do not assume previous conversations are persistent memory.
 - Use project Markdown files as the source of truth.
-    
