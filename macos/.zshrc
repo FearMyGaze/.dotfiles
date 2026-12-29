@@ -80,6 +80,10 @@ command -v zoxide >/dev/null && eval "$(zoxide init zsh)"
 command -v starship >/dev/null && eval "$(starship init zsh)"
 command -v fzf >/dev/null && eval "$(fzf --zsh)"
 
+
+# Cloudflare CLI
+if [ -f '/Users/giorgos/Library/Preferences/cloudflare/completions/cf.zsh' ]; then source '/Users/giorgos/Library/Preferences/cloudflare/completions/cf.zsh'; fi
+
 # Functions
 function mdir {
   mkdir -p "$@" && cd "$@"
